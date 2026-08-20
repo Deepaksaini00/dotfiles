@@ -1,0 +1,6 @@
+*.save
+*.save.*
+*.log
+*.tmp
+fish_variables
+.DS_Store

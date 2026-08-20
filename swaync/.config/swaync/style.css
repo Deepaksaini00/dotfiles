@@ -1,0 +1,60 @@
+
+/* =====================================================
+   1. CONTROL CENTER / SLIDE-OUT PANEL (History Window)
+   ====================================================== */
+.control-center {
+  /* Set your preferred panel width */
+  width: 100px;
+  
+  /* Set spacing from screen edges */
+  margin: 0px;
+  border-radius: 10px;
+  background: rgba(158, 184, 206, 0.852);
+  border: 2px solid #688cc6;
+  padding: 0px;
+}
+
+/* ======================================================
+   2. TOP-RIGHT NOTIFICATION POPUPS (Toast Alerts)
+   ====================================================== */
+.notification-row {
+  /* Controls padding around popups */
+  outline: none;
+  margin-bottom: 0px;
+  padding:0px;
+}
+
+.notification-row .notification {
+  /* Set exact dimensions for incoming toast alerts */
+  width: 100px;
+  min-height: 80px;
+  max-height: 200px;
+  
+  margin:0px;
+  border-radius: 12px;
+  /* background: #1e1e2e; */
+  padding: 5px 4px;
+  background: rgba(30, 30, 46, 0.65);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+}
+
+/* Adjust title & text size inside popups */
+.notification-content {
+  margin-top: 10px;
+}
+
+.notification-content .summary {
+  font-size: 15px;
+  font-weight: bold;
+  color: #cdd6f4;
+  margin-bottom: 5px;
+}
+
+.notification-content .body {
+  font-size: 12px;
+  line-height:1.4;
+  color: #a6adc8;
+}

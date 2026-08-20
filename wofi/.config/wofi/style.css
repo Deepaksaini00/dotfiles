@@ -1,0 +1,20 @@
+*{
+	border:non;
+}
+window{
+	font-size: 18px;
+	font-family: "Ubuntu";
+	background-color: rgba(50,50,50,0.9);
+	color: white; 
+
+}
+
+#entry:selected{
+	padding: 0.30em;
+}
+
+image{
+	margin-left:.25em;
+	margin-right: .25em;
+}
+

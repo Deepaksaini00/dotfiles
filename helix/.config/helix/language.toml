@@ -1,0 +1,40 @@
+
+[[language]]
+name = "python"
+scope = "source.python"
+language-servers = ["ty", "jedi-language-server", "ruff", "pylsp"]
+indent = { tab-width = 4, unit = "\t" }
+
+[[language]]
+name = "bash"
+scope = "source.bash"
+indent = { tab-width = 4, unit = "\t" }
+
+[language-server.pylsp.config.plugins]
+flake8 = {enabled = false}
+autopep8 = {enabled = false}
+mccabe = {enabled = false}
+pycodestyle = {enabled = false}
+pyflakes = {enabled = false}
+pylint = {enabled = false}
+yapf = {enabled = false}
+ruff = {enabled = true, ignore = ["F401","F841"], lineLength = 120 }
+
+
+[[language]]
+name = "typescript"
+language-servers = ["typescript-language-server"]
+indent = { tab-width = 4, unit = "\\t" }
+formatter = { command = "prettier", args = ["--stdin", "--parser", "typescript"] }
+auto-format = true
+
+[[language]]
+name = "tsx"
+language-servers = ["typescript-language-server", "eslint"]
+indent = { tab-width = 4, unit = "\\t" }
+formatter = { command = "prettier", args = ["--stdin", "--parser", "typescript"] }
+auto-format = true
+
+# [format]
+
+# {"*.{js,jsx,ts,tsx,json,md,yaml,yml}"} = ["dprint", "prettier"]
