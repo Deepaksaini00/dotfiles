@@ -23,12 +23,12 @@ sudo pacman -S git stow
 
 sudo apt update && sudo apt install -y git stow
 
+```bash
 
 2. Clone the Repository
 
 Clone this repository directly into your home directory as ~/dotfiles:
 
-```bash
 git clone [https://github.com/Deepaksaini00/dotfiles.git](https://github.com/Deepaksaini00/dotfiles.git) ~/dotfiles
 
 
